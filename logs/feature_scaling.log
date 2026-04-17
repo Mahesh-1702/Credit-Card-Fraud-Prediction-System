@@ -1,0 +1,30 @@
+2026-04-17 14:30:37,950 - feature_scaling - INFO - Training data independent size : (223860, 15) and column names Index(['RevolvingUtilizationOfUnsecuredLines_trim', 'age_trim',
+       'DebtRatio_trim', 'NumberOfOpenCreditLinesAndLoans_trim',
+       'NumberRealEstateLoansOrLines_trim', 'MonthlyIncome_replaced_trim',
+       'NumberOfDependents_replaced_trim', 'Gender_Male', 'Region_East',
+       'Region_North', 'Region_South', 'Region_West', 'Rented_OwnHouse_od',
+       'Occupation_od', 'Education_od'],
+      dtype='str')
+2026-04-17 14:30:37,950 - feature_scaling - INFO - Training data depdepent size : (223860,)
+2026-04-17 14:30:37,950 - feature_scaling - INFO - Testing data independent size : (30000, 15)
+2026-04-17 14:30:37,950 - feature_scaling - INFO - Testing data dependent size : (30000,)
+2026-04-17 14:30:37,976 - feature_scaling - INFO - before :    RevolvingUtilizationOfUnsecuredLines_trim   age_trim  DebtRatio_trim  NumberOfOpenCreditLinesAndLoans_trim  ...  Region_West  Rented_OwnHouse_od  Occupation_od  Education_od
+0                                    0.23714  14.359943        0.239789                                2.1924  ...          1.0                 0.0            4.0           0.0
+
+[1 rows x 15 columns]
+2026-04-17 14:30:38,109 - feature_scaling - INFO - after scaling down the values are: 
+ (223860, 15)
+2026-04-17 14:30:38,109 - feature_scaling - INFO - after scaling down the values are: 
+ (30000, 15)
+2026-04-17 14:30:38,402 - feature_scaling - INFO - Test Accuracy : 0.7694666666666666
+2026-04-17 14:30:38,410 - feature_scaling - INFO - Test Confusion Matrix : [[ 1573   383]
+ [ 6533 21511]]
+2026-04-17 14:30:38,442 - feature_scaling - INFO - Classification report :               precision    recall  f1-score   support
+
+           0       0.19      0.80      0.31      1956
+           1       0.98      0.77      0.86     28044
+
+    accuracy                           0.77     30000
+   macro avg       0.59      0.79      0.59     30000
+weighted avg       0.93      0.77      0.83     30000
+

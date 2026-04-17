@@ -1,0 +1,14 @@
+2026-04-17 14:30:36,964 - var_tran_outlier - INFO - After Train Column Name : Index(['NPA Status_trim', 'RevolvingUtilizationOfUnsecuredLines_trim',
+       'age_trim', 'NumberOfTime30-59DaysPastDueNotWorse_trim',
+       'DebtRatio_trim', 'NumberOfOpenCreditLinesAndLoans_trim',
+       'NumberOfTimes90DaysLate_trim', 'NumberRealEstateLoansOrLines_trim',
+       'NumberOfTime60-89DaysPastDueNotWorse_trim',
+       'MonthlyIncome_replaced_trim', 'NumberOfDependents_replaced_trim'],
+      dtype='str')
+2026-04-17 14:30:36,965 - var_tran_outlier - INFO - AFter Test Column Name : Index(['NPA Status_trim', 'RevolvingUtilizationOfUnsecuredLines_trim',
+       'age_trim', 'NumberOfTime30-59DaysPastDueNotWorse_trim',
+       'DebtRatio_trim', 'NumberOfOpenCreditLinesAndLoans_trim',
+       'NumberOfTimes90DaysLate_trim', 'NumberRealEstateLoansOrLines_trim',
+       'NumberOfTime60-89DaysPastDueNotWorse_trim',
+       'MonthlyIncome_replaced_trim', 'NumberOfDependents_replaced_trim'],
+      dtype='str')

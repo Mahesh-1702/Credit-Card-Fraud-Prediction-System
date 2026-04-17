@@ -1,0 +1,235 @@
+2026-04-17 14:30:32,251 - Main - INFO - Total data_size : (150002, 18)
+2026-04-17 14:30:32,474 - Main - INFO - Null values : 
+ : NPA Status                                  0
+RevolvingUtilizationOfUnsecuredLines        0
+age                                         0
+Gender                                      0
+Region                                      0
+MonthlyIncome                           29731
+Rented_OwnHouse                             0
+Occupation                                  0
+Education                                   0
+NumberOfTime30-59DaysPastDueNotWorse        0
+DebtRatio                                   0
+NumberOfOpenCreditLinesAndLoans             0
+NumberOfTimes90DaysLate                     0
+NumberRealEstateLoansOrLines                0
+NumberOfTime60-89DaysPastDueNotWorse        0
+NumberOfDependents                       3924
+Good_Bad                                    0
+dtype: int64
+2026-04-17 14:30:32,590 - Main - INFO - Train Data Size : 120000 : 120000 
+: total train data : (120000, 16)
+2026-04-17 14:30:32,590 - Main - INFO - Test Data Size : 30000 : 30000 
+: total test data : (30000, 16)
+2026-04-17 14:30:32,673 - Main - INFO - Before Handling NUll values X_train Column names and shape : (120000, 16) 
+ : Index(['NPA Status', 'RevolvingUtilizationOfUnsecuredLines', 'age', 'Gender',
+       'Region', 'MonthlyIncome', 'Rented_OwnHouse', 'Occupation', 'Education',
+       'NumberOfTime30-59DaysPastDueNotWorse', 'DebtRatio',
+       'NumberOfOpenCreditLinesAndLoans', 'NumberOfTimes90DaysLate',
+       'NumberRealEstateLoansOrLines', 'NumberOfTime60-89DaysPastDueNotWorse',
+       'NumberOfDependents'],
+      dtype='str') : NPA Status                                  0
+RevolvingUtilizationOfUnsecuredLines        0
+age                                         0
+Gender                                      0
+Region                                      0
+MonthlyIncome                           23767
+Rented_OwnHouse                             0
+Occupation                                  0
+Education                                   0
+NumberOfTime30-59DaysPastDueNotWorse        0
+DebtRatio                                   0
+NumberOfOpenCreditLinesAndLoans             0
+NumberOfTimes90DaysLate                     0
+NumberRealEstateLoansOrLines                0
+NumberOfTime60-89DaysPastDueNotWorse        0
+NumberOfDependents                       3165
+dtype: int64
+2026-04-17 14:30:32,696 - Main - INFO - Before Handling NUll values X_test Column names and shape : (30000, 16) 
+ : Index(['NPA Status', 'RevolvingUtilizationOfUnsecuredLines', 'age', 'Gender',
+       'Region', 'MonthlyIncome', 'Rented_OwnHouse', 'Occupation', 'Education',
+       'NumberOfTime30-59DaysPastDueNotWorse', 'DebtRatio',
+       'NumberOfOpenCreditLinesAndLoans', 'NumberOfTimes90DaysLate',
+       'NumberRealEstateLoansOrLines', 'NumberOfTime60-89DaysPastDueNotWorse',
+       'NumberOfDependents'],
+      dtype='str') : NPA Status                                 0
+RevolvingUtilizationOfUnsecuredLines       0
+age                                        0
+Gender                                     0
+Region                                     0
+MonthlyIncome                           5964
+Rented_OwnHouse                            0
+Occupation                                 0
+Education                                  0
+NumberOfTime30-59DaysPastDueNotWorse       0
+DebtRatio                                  0
+NumberOfOpenCreditLinesAndLoans            0
+NumberOfTimes90DaysLate                    0
+NumberRealEstateLoansOrLines               0
+NumberOfTime60-89DaysPastDueNotWorse       0
+NumberOfDependents                       759
+dtype: int64
+2026-04-17 14:30:33,238 - Main - INFO - After Handling NUll values X_train Column names and shape : (120000, 16) 
+ : Index(['NPA Status', 'RevolvingUtilizationOfUnsecuredLines', 'age', 'Gender',
+       'Region', 'Rented_OwnHouse', 'Occupation', 'Education',
+       'NumberOfTime30-59DaysPastDueNotWorse', 'DebtRatio',
+       'NumberOfOpenCreditLinesAndLoans', 'NumberOfTimes90DaysLate',
+       'NumberRealEstateLoansOrLines', 'NumberOfTime60-89DaysPastDueNotWorse',
+       'MonthlyIncome_replaced', 'NumberOfDependents_replaced'],
+      dtype='str') : NPA Status                              0
+RevolvingUtilizationOfUnsecuredLines    0
+age                                     0
+Gender                                  0
+Region                                  0
+Rented_OwnHouse                         0
+Occupation                              0
+Education                               0
+NumberOfTime30-59DaysPastDueNotWorse    0
+DebtRatio                               0
+NumberOfOpenCreditLinesAndLoans         0
+NumberOfTimes90DaysLate                 0
+NumberRealEstateLoansOrLines            0
+NumberOfTime60-89DaysPastDueNotWorse    0
+MonthlyIncome_replaced                  0
+NumberOfDependents_replaced             0
+dtype: int64
+2026-04-17 14:30:33,264 - Main - INFO - After Handling NUll values X_test Column names and shape : (30000, 16) 
+ : Index(['NPA Status', 'RevolvingUtilizationOfUnsecuredLines', 'age', 'Gender',
+       'Region', 'Rented_OwnHouse', 'Occupation', 'Education',
+       'NumberOfTime30-59DaysPastDueNotWorse', 'DebtRatio',
+       'NumberOfOpenCreditLinesAndLoans', 'NumberOfTimes90DaysLate',
+       'NumberRealEstateLoansOrLines', 'NumberOfTime60-89DaysPastDueNotWorse',
+       'MonthlyIncome_replaced', 'NumberOfDependents_replaced'],
+      dtype='str') : NPA Status                              0
+RevolvingUtilizationOfUnsecuredLines    0
+age                                     0
+Gender                                  0
+Region                                  0
+Rented_OwnHouse                         0
+Occupation                              0
+Education                               0
+NumberOfTime30-59DaysPastDueNotWorse    0
+DebtRatio                               0
+NumberOfOpenCreditLinesAndLoans         0
+NumberOfTimes90DaysLate                 0
+NumberRealEstateLoansOrLines            0
+NumberOfTime60-89DaysPastDueNotWorse    0
+MonthlyIncome_replaced                  0
+NumberOfDependents_replaced             0
+dtype: int64
+2026-04-17 14:30:33,265 - Main - INFO - before splitting the X_train Cols : Index(['NPA Status', 'RevolvingUtilizationOfUnsecuredLines', 'age', 'Gender',
+       'Region', 'Rented_OwnHouse', 'Occupation', 'Education',
+       'NumberOfTime30-59DaysPastDueNotWorse', 'DebtRatio',
+       'NumberOfOpenCreditLinesAndLoans', 'NumberOfTimes90DaysLate',
+       'NumberRealEstateLoansOrLines', 'NumberOfTime60-89DaysPastDueNotWorse',
+       'MonthlyIncome_replaced', 'NumberOfDependents_replaced'],
+      dtype='str')
+2026-04-17 14:30:33,266 - Main - INFO - before splitting the X_test Cols : Index(['NPA Status', 'RevolvingUtilizationOfUnsecuredLines', 'age', 'Gender',
+       'Region', 'Rented_OwnHouse', 'Occupation', 'Education',
+       'NumberOfTime30-59DaysPastDueNotWorse', 'DebtRatio',
+       'NumberOfOpenCreditLinesAndLoans', 'NumberOfTimes90DaysLate',
+       'NumberRealEstateLoansOrLines', 'NumberOfTime60-89DaysPastDueNotWorse',
+       'MonthlyIncome_replaced', 'NumberOfDependents_replaced'],
+      dtype='str')
+2026-04-17 14:30:33,270 - Main - INFO - Index(['NPA Status', 'RevolvingUtilizationOfUnsecuredLines', 'age',
+       'NumberOfTime30-59DaysPastDueNotWorse', 'DebtRatio',
+       'NumberOfOpenCreditLinesAndLoans', 'NumberOfTimes90DaysLate',
+       'NumberRealEstateLoansOrLines', 'NumberOfTime60-89DaysPastDueNotWorse',
+       'MonthlyIncome_replaced', 'NumberOfDependents_replaced'],
+      dtype='str') : (120000, 11)
+2026-04-17 14:30:33,271 - Main - INFO - Index(['NPA Status', 'RevolvingUtilizationOfUnsecuredLines', 'age',
+       'NumberOfTime30-59DaysPastDueNotWorse', 'DebtRatio',
+       'NumberOfOpenCreditLinesAndLoans', 'NumberOfTimes90DaysLate',
+       'NumberRealEstateLoansOrLines', 'NumberOfTime60-89DaysPastDueNotWorse',
+       'MonthlyIncome_replaced', 'NumberOfDependents_replaced'],
+      dtype='str') : (30000, 11)
+2026-04-17 14:30:33,271 - Main - INFO - ==============================================================================
+2026-04-17 14:30:33,272 - Main - INFO - Index(['Gender', 'Region', 'Rented_OwnHouse', 'Occupation', 'Education'], dtype='str') : (120000, 5)
+2026-04-17 14:30:33,272 - Main - INFO - Index(['Gender', 'Region', 'Rented_OwnHouse', 'Occupation', 'Education'], dtype='str') : (30000, 5)
+2026-04-17 14:30:33,273 - Main - INFO - Before Train Column Name : Index(['NPA Status', 'RevolvingUtilizationOfUnsecuredLines', 'age',
+       'NumberOfTime30-59DaysPastDueNotWorse', 'DebtRatio',
+       'NumberOfOpenCreditLinesAndLoans', 'NumberOfTimes90DaysLate',
+       'NumberRealEstateLoansOrLines', 'NumberOfTime60-89DaysPastDueNotWorse',
+       'MonthlyIncome_replaced', 'NumberOfDependents_replaced'],
+      dtype='str')
+2026-04-17 14:30:33,274 - Main - INFO - Before Test Column Name : Index(['NPA Status', 'RevolvingUtilizationOfUnsecuredLines', 'age',
+       'NumberOfTime30-59DaysPastDueNotWorse', 'DebtRatio',
+       'NumberOfOpenCreditLinesAndLoans', 'NumberOfTimes90DaysLate',
+       'NumberRealEstateLoansOrLines', 'NumberOfTime60-89DaysPastDueNotWorse',
+       'MonthlyIncome_replaced', 'NumberOfDependents_replaced'],
+      dtype='str')
+2026-04-17 14:30:36,965 - Main - INFO - After Train Column Name : Index(['NPA Status_trim', 'RevolvingUtilizationOfUnsecuredLines_trim',
+       'age_trim', 'NumberOfTime30-59DaysPastDueNotWorse_trim',
+       'DebtRatio_trim', 'NumberOfOpenCreditLinesAndLoans_trim',
+       'NumberOfTimes90DaysLate_trim', 'NumberRealEstateLoansOrLines_trim',
+       'NumberOfTime60-89DaysPastDueNotWorse_trim',
+       'MonthlyIncome_replaced_trim', 'NumberOfDependents_replaced_trim'],
+      dtype='str')
+2026-04-17 14:30:36,965 - Main - INFO - After Test Column Name : Index(['NPA Status_trim', 'RevolvingUtilizationOfUnsecuredLines_trim',
+       'age_trim', 'NumberOfTime30-59DaysPastDueNotWorse_trim',
+       'DebtRatio_trim', 'NumberOfOpenCreditLinesAndLoans_trim',
+       'NumberOfTimes90DaysLate_trim', 'NumberRealEstateLoansOrLines_trim',
+       'NumberOfTime60-89DaysPastDueNotWorse_trim',
+       'MonthlyIncome_replaced_trim', 'NumberOfDependents_replaced_trim'],
+      dtype='str')
+2026-04-17 14:30:37,038 - Main - INFO - the train data num Index(['RevolvingUtilizationOfUnsecuredLines_trim', 'age_trim',
+       'DebtRatio_trim', 'NumberOfOpenCreditLinesAndLoans_trim',
+       'NumberRealEstateLoansOrLines_trim', 'MonthlyIncome_replaced_trim',
+       'NumberOfDependents_replaced_trim'],
+      dtype='str') and train cat Index(['Gender', 'Region', 'Rented_OwnHouse', 'Occupation', 'Education'], dtype='str')
+2026-04-17 14:30:37,038 - Main - INFO - the test data Index(['RevolvingUtilizationOfUnsecuredLines_trim', 'age_trim',
+       'DebtRatio_trim', 'NumberOfOpenCreditLinesAndLoans_trim',
+       'NumberRealEstateLoansOrLines_trim', 'MonthlyIncome_replaced_trim',
+       'NumberOfDependents_replaced_trim'],
+      dtype='str') and it is shape Index(['Gender', 'Region', 'Rented_OwnHouse', 'Occupation', 'Education'], dtype='str')
+2026-04-17 14:30:37,363 - Main - INFO - final data training is Index(['RevolvingUtilizationOfUnsecuredLines_trim', 'age_trim',
+       'DebtRatio_trim', 'NumberOfOpenCreditLinesAndLoans_trim',
+       'NumberRealEstateLoansOrLines_trim', 'MonthlyIncome_replaced_trim',
+       'NumberOfDependents_replaced_trim', 'Gender_Male', 'Region_East',
+       'Region_North', 'Region_South', 'Region_West', 'Rented_OwnHouse_od',
+       'Occupation_od', 'Education_od'],
+      dtype='str')
+2026-04-17 14:30:37,363 - Main - INFO - final data testing is Index(['RevolvingUtilizationOfUnsecuredLines_trim', 'age_trim',
+       'DebtRatio_trim', 'NumberOfOpenCreditLinesAndLoans_trim',
+       'NumberRealEstateLoansOrLines_trim', 'MonthlyIncome_replaced_trim',
+       'NumberOfDependents_replaced_trim', 'Gender_Male', 'Region_East',
+       'Region_North', 'Region_South', 'Region_West', 'Rented_OwnHouse_od',
+       'Occupation_od', 'Education_od'],
+      dtype='str')
+2026-04-17 14:30:37,395 - Main - INFO -  final training data is         RevolvingUtilizationOfUnsecuredLines_trim   age_trim  DebtRatio_trim  NumberOfOpenCreditLinesAndLoans_trim  ...  Region_West  Rented_OwnHouse_od  Occupation_od  Education_od
+0                                        0.237140  14.359943        0.239789                              2.192400  ...          1.0                 0.0            4.0           0.0
+1                                        0.296815  18.440007        0.500286                              4.053074  ...          0.0                 0.0            4.0           1.0
+2                                        0.343334  13.309492        0.237871                              2.837959  ...          0.0                 1.0            0.0           4.0
+3                                        0.237910  14.870121        0.056955                              1.352471  ...          1.0                 0.0            0.0           4.0
+4                                        0.000000  18.440007        0.365674                              2.837959  ...          0.0                 0.0            0.0           0.0
+...                                           ...        ...             ...                                   ...  ...          ...                 ...            ...           ...
+119995                                   0.003159  15.863640        0.282986                              3.117028  ...          1.0                 0.0            4.0           0.0
+119996                                   0.077015  21.044391        1.049285                              3.840328  ...          1.0                 0.0            4.0           2.0
+119997                                   0.062058  17.060656        0.436466                              3.374770  ...          0.0                 1.0            1.0           4.0
+119998                                   0.162134  13.839978        0.024796                              1.352471  ...          0.0                 1.0            4.0           4.0
+119999                                   0.155802  19.981792        0.096787                              2.192400  ...          0.0                 1.0            4.0           3.0
+
+[120000 rows x 15 columns] 
+ and it shape (120000, 15)
+2026-04-17 14:30:37,425 - Main - INFO -  final testing data is        RevolvingUtilizationOfUnsecuredLines_trim   age_trim  DebtRatio_trim  NumberOfOpenCreditLinesAndLoans_trim  ...  Region_West  Rented_OwnHouse_od  Occupation_od  Education_od
+0                                       0.365133  12.972591        1.049285                              0.251182  ...          0.0                 1.0            4.0           4.0
+1                                       0.000000  20.338677        0.127616                              3.587395  ...          0.0                 1.0            3.0           3.0
+2                                       0.034595  18.049737        0.198027                              2.820009  ...          0.0                 1.0            1.0           3.0
+3                                       0.367241  16.167559        0.143875                              2.181130  ...          1.0                 1.0            0.0           4.0
+4                                       0.366153  18.310817        1.049285                              3.809711  ...          1.0                 1.0            2.0           4.0
+...                                          ...        ...             ...                                   ...  ...          ...                 ...            ...           ...
+29995                                   0.116030  20.338677        0.015140                              2.820009  ...          0.0                 1.0            0.0           0.0
+29996                                   0.000000  22.035089        0.269841                              2.820009  ...          0.0                 1.0            2.0           4.0
+29997                                   0.283017  16.715658        0.312732                              4.761616  ...          1.0                 1.0            4.0           0.0
+29998                                   0.089196  19.841257        0.262437                              4.588361  ...          0.0                 1.0            1.0           4.0
+29999                                   0.001369  19.590259        0.162979                              3.095817  ...          0.0                 1.0            3.0           3.0
+
+[30000 rows x 15 columns] 
+ and it shape (30000, 15)
+2026-04-17 14:30:37,440 - Main - INFO - check how many are good rows 1 111930
+2026-04-17 14:30:37,455 - Main - INFO - check how many are bad rows 0 8070
+2026-04-17 14:30:37,455 - Main - INFO - training data shape (120000, 15)
+2026-04-17 14:30:37,921 - Main - INFO - check how many are good rows 1 111930
+2026-04-17 14:30:37,949 - Main - INFO - check how many are bad rows 0 111930
+2026-04-17 14:30:37,949 - Main - INFO - training data shape (223860, 15)
